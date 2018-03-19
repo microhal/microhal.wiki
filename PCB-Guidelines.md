@@ -11,3 +11,4 @@ If device don't require UART RX and TX pins microhal reduced connector should be
 - [ ] Board have board or device name, best on both sides.
 - [ ] All external connector are described. 
 - [ ] Board have version number. 
+- [ ] If board contain sensor that is measuring few axis data, that axis should be marked on silkscrean layer.
