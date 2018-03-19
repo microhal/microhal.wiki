@@ -6,7 +6,7 @@ Devices list:<br>
 | AK8975      | No                  |                     |
 | HX711       | No                  |                     |
 | AD7903      | No                  |                     |
-| AT45DB041D  | Yes                 | 10                  |
+| AT45DB041D  | [Yes](https://circuitmaker.com/Projects/Details/Jakub-Kwolek/uHALAT45DB041)                 | 10                  |
 | BMP180      | Yes                 | 10                  |
 | LEPTON      | No                  |                     |
 | MAG3110     | Yes                 | 10                  | 1
@@ -15,7 +15,7 @@ Devices list:<br>
 | MPL3115A2   | Yes                 | 10                  |
 | RFM70       | Yes                 | 10                  | 2
 | ISL29023    | Yes                 | 10                  | 1
-| DS18B20     | Yes                 |
+| DS18B20     | [Yes](https://circuitmaker.com/Projects/Details/Jakub-Kwolek/uHALDS18B20)                 |
 | DS2782      | Yes                 |
 | DS2786      | Yes                 |
 | MAX5134     | No                  |
@@ -32,7 +32,7 @@ Devices list:<br>
 | LIS331HH    | Yes                 |
 | LIS3DSH     | No                  |
 | LSM330DL    | Yes                 |
-| M24C16      | Yes                 |
+| M24C16      | [Yes](https://circuitmaker.com/Projects/Details/Jakub-Kwolek/uHALM24C16)                 |
 | SHT21       | Yes                 | 10                  | 1
 | TMP006      | Yes                 | 10                  | 1
 | WS2812      | No                  |
