@@ -7,7 +7,7 @@ Devices list:<br>
 | HX711       | No                  |                     |
 | AD7903      | No                  |                     |
 | AT45DB041D  | [Yes](https://circuitmaker.com/Projects/Details/Jakub-Kwolek/uHALAT45DB041)                 | 20                  |
-| BMP180      | [Yes](/microHAL/microhal/tree/devel/drivers/Bosch/BMP180/doc/hardware/breakout%20board)                 | 10                  |
+| BMP180      | [Yes](/microHAL/microhal/tree/devel/drivers/Bosch/BMP180/doc/hardware/breakout%20board)                 | 10                  | 1
 | LEPTON      | No                  |                     |
 | MAG3110     | [Yes](/microHAL/microhal/tree/devel/drivers/Freescale%20Semiconductor/MAG3110/doc/hardware/breakout%20board)                 | 10                  | 1
 | MPL115A1    | No                  |
