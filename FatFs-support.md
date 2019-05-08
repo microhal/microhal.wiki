@@ -1,7 +1,8 @@
 FatFs is a generic FAT/exFAT filesystem module for small embedded systems. 
 Original library files and documentation can be found here: http://www.elm-chan.org/fsw/ff/00index_e.html
 
-In microhal framework we added middle layer software that simplified integrating FatFs library into your project.
+In microhal framework we added middle layer software that simplified integrating FatFs library into your project.<br>
+We also prowided std library connector to FatFs so you can manipulate files by calling standard library functions ie.: fopen, fwrite or use C++ steams to write or read files.
 
 ### Example project that are using FatFs:
 1. **\<microhal dir\>/demo projects/GPS SD Card logger** - it is small application to log GPS data into SD Card
@@ -11,6 +12,11 @@ In microhal framework we added middle layer software that simplified integrating
 * **\<microhal dir\>/components/FatFsConnector** - contain source code that connects FatFs library with microhal framework, contain SDDisk and RAMDisk source code
 * **\<microhal dir\>/components/SDCard** - (optional) it is required only when you want to use SDCard as a storage.
 * **ffconf.h** - this is configuration file for FatFs library you can find example ones in demo projects
+
+### Configuration
+There are two places when FatFs configuration take place:
+1. **ffconf.h** - please consult FatFs original documentation for options inside this file
+2. **microhalConfig.h** - in section  _FatFs module configuration_ you can adjust number of files opened simultaneously.
 
 ### Adding SD Card disk;
 
