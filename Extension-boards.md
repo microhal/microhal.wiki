@@ -24,3 +24,18 @@
 | J1 A SS      | PA15 (SPI1)
 | J1 A RXD     | PA10 (USART1)
 | J1 A TXD     | PB6 (USART1)
+|              |
+| J2 A GPIO1   | PC8
+| J2 A GPIO2   | PD8
+| J2 A GPIO3   | PB1
+| J2 A GPIO4   | PC6
+| J2 A GPIO5   | PC5
+| J2 A GPIO6   | PA9
+| J2 A SDA     | PB9 (I2C1)
+| J2 A SCL     | PB8 (I2C1)
+| J2 A MISO    | PA6 (SPI1)
+| J2 A MOSI    | PA7 (SPI1)
+| J2 A SCK     | PA5 (SPI1)
+| J2 A SS      | PB2 (SPI1)
+| J2 A RXD     | PA12 (USART6)
+| J2 A TXD     | PA11 (USART6)
